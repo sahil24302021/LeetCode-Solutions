@@ -1,6 +1,4 @@
 # https://leetcode.com/problems/two-sum/
-# AI-generated Python practice solution.
-# Locally validated; LeetCode acceptance unverified.
 
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
